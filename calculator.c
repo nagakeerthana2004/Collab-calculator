@@ -22,3 +22,20 @@ float divide(float a,float b)
 
     return a/b;
 }
+
+int mod(int a, int b)
+{
+    return a % b;
+}
+
+float power(float base, int exponent)
+{
+    float result = 1;
+
+    for(int i = 0; i < exponent; i++)
+    {
+        result *= base;
+    }
+
+    return result;
+}
